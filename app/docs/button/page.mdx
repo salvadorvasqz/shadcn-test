@@ -1,0 +1,92 @@
+import {
+  ButtonSize,
+  ButtonSecondary,
+  ButtonGhost,
+  ButtonDestructive,
+} from "@/components/demos/button-demo";
+import { ComponentPreview } from "@/components/previews/component-preview";
+
+<span className="font-bold text-2xl">Button</span>
+
+Displays a button or a component that looks like a button.
+
+<span className="text-xl">Examples</span>
+
+<span className="font-bold text-xl">Size</span>
+
+<ComponentPreview code={`
+import { ArrowUpRightIcon } from "lucide-react";
+
+import { Button } from "@/components/ui/button";
+
+export function ButtonSize() {
+  return (
+    <div className="flex flex-col items-start gap-8 sm:flex-row">
+      <div className="flex items-start gap-2">
+        <Button size="sm">Small</Button>
+        <Button size="icon-sm">
+          <ArrowUpRightIcon />
+        </Button>
+      </div>
+      <div className="flex items-start gap-2">
+        <Button>Default</Button>
+        <Button size="icon">
+          <ArrowUpRightIcon />
+        </Button>
+      </div>
+      <div className="flex items-start gap-2">
+        <Button size="lg">Large</Button>
+        <Button size="icon-lg">
+          <ArrowUpRightIcon />
+        </Button>
+      </div>
+    </div>
+  );
+}
+`}
+
+>
+
+  <ButtonSize />
+</ComponentPreview>
+
+<span className="font-bold text-xl">Secondary</span>
+
+<ComponentPreview code={`
+import { Button } from "@/components/ui/button";
+
+export function ButtonSecondary() {
+  return <Button variant="secondary">Secondary</Button>;
+}
+`}
+>
+  <ButtonSecondary />
+</ComponentPreview>
+
+<span className="font-bold text-xl">Ghost</span>
+
+<ComponentPreview code={`
+import { Button } from "@/components/ui/button";
+
+export function ButtonGhost() {
+  return <Button variant="ghost">Ghost</Button>;
+}
+`}
+>
+  <ButtonGhost />
+</ComponentPreview>
+
+<span className="font-bold text-xl">Destructive</span>
+
+<ComponentPreview code={`
+import { Button } from "@/components/ui/button";
+
+export function ButtonDestructive() {
+  return <Button variant="destructive">Destructive</Button>;
+}
+`}
+>
+  <ButtonDestructive />
+</ComponentPreview
+
+>
